@@ -1,39 +1,79 @@
-# 💫 About Me:
-*Aspiring Data Analyst & Data Scientist | Python • SQL • Power BI • AI/ML | Passionate about building projects, analyzing data, and exploring real-world applications of technology.*<br>
+# Hi there, I'm Vishnu Dalvi! 👋
 
+### Aspiring Data Analyst | Data Science Enthusiast
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_vishnu_23_) 
+I’m passionate about transforming raw data into meaningful insights and building data-driven solutions to real-world problems.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vishnutechie23&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vishnutechie23&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vishnutechie23&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vishnutechie23&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🔍 Interested in Data Analytics, Data Science, and Business Intelligence.
+- 📊 Building interactive dashboards and data visualization projects.
+- 🐍 Working with Python, SQL, and Power BI.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Continuously learning and building projects to strengthen my skills.
 
 ---
-[![](https://komarev.com/ghpvc/?username=vishnutechie23&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack & Tools
 
-<!--
-**vishnutechie23/vishnutechie23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Programming & Data Analysis**
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+\
+
+
+**Data Visualization & BI**
+
+
+\
+
+
+**Database & Development Tools**
+
+
+
+\
+
+
+---
+
+## 📌 Featured Projects
+
+### 🌦️ India Weather Analytics
+
+District-level weather analysis across India (2000–2024), exploring rainfall patterns, temperature trends, and seasonal variations through interactive Power BI dashboards.
+
+**Tools:** Python, Pandas, PostgreSQL, Power BI
+
+🔗 [View Project](https://github.com/vishnutechie23/India_Weather_Analytics)
+
+### 🏦 Banking Analytics Dashboard
+
+An end-to-end banking analytics project focused on transaction trends, customer behaviour, payment patterns, and fraud analysis using Tableau and Power BI.
+
+**Tools:** Python, SQL, Tableau, Power BI
+
+🔗 [View Project](https://github.com/vishnutechie23/banking-analytics-dashboard-project)
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=vishnutechie23&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=vishnutechie23\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=vishnutechie23&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=vishnutechie23\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vishnutechie23&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vishnutechie23\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://instagram.com/\_vishnu_23\_](https://instagram.com/_vishnu_23_)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/vishnutechie23](https://github.com/vishnutechie23)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Turning data into insights, and insights into impact."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=vishnutechie23&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=vishnutechie23\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views"/>
+\</p>
